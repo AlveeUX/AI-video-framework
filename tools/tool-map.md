@@ -5,7 +5,8 @@ Which tool does which job. Update the status as tools are tested.
 | Job | Starter tool | Other options to evaluate |
 |---|---|---|
 | Convert, cut, and render video | FFmpeg | - |
-| Programmatic video (code) | Remotion | HyperFrames (https://github.com/heygen-com/hyperframes) |
+| Programmatic video (code) | Remotion | - |
+| Programmatic video (code) | HyperFrames | - |
 | AI video generation | - | Wan, LTX, HunyuanVideo, CogVideoX, Open-Sora |
 | Editing with AI agents | - | OpenMontage, OpenChatCut, FireRed-OpenStoryline |
 | Desktop editors | - | Kdenlive, Scarlet, OpenFilm |
