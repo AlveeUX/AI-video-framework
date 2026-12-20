@@ -8,6 +8,7 @@ Starter tools (FFmpeg, Remotion) are covered in `tools/`.
 
 | Repo | Link | Category | Status | Date | Notes |
 |---|---|---|---|---|---|
+| heygen-com/hyperframes | https://github.com/heygen-com/hyperframes | Programmatic video (code) | Not evaluated | | Suggested starter alternative to Remotion; README not yet reviewed |
 | Wan-Video/Wan2.2 | https://github.com/Wan-Video/Wan2.2 | Video generation model | Not evaluated | | Apache 2.0; 80GB VRAM for A14B, 24GB for 5B |
 | Wan-Video/Wan2.1 | https://github.com/Wan-Video/Wan2.1 | Video generation model | Not evaluated | | Not reviewed yet |
 | Lightricks/LTX-2 | https://github.com/Lightricks/LTX-2 | Video and audio generation | Not evaluated | | Code Apache 2.0; weights under a separate license |
